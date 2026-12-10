@@ -82,8 +82,8 @@ The queue is open. If you want a second pair of eyes on something, or you think 
 ### Right now
 
 - **Review queue:** empty. Nothing is waiting on me.
-- **Last commit in the private work:** 15d ago.
-- **Updated:** 2026-12-09 18:59 UTC by [this workflow](.github/workflows/profile-refresh.yml).
+- **Last commit in the private work:** 16d ago.
+- **Updated:** 2026-12-10 20:56 UTC by [this workflow](.github/workflows/profile-refresh.yml).
 
 <sub>Aggregates only: the repositories I work in are private, so no names, numbers, titles or commit subjects appear here.</sub>
 <!-- END:AUTO -->
